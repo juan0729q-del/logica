@@ -1,1 +1,516 @@
-<h1>Hola Codex</h1>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Una guía interactiva para aprender lógica proposicional mediante símbolos, ejemplos, tablas de verdad y ejercicios."
+    />
+    <title>Lógica Proposicional | Aprende razonando</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de Lógica Proposicional">
+        <span class="brand-mark" aria-hidden="true">∴</span>
+        <span>Lógica<span class="brand-accent">Pro</span></span>
+      </a>
+      <nav class="main-navigation" aria-label="Navegación principal">
+        <a href="#conceptos">Conceptos</a>
+        <a href="#conectores">Conectores</a>
+        <a href="#tablas">Tablas</a>
+        <a href="#practica">Practica</a>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Curso base · Filosofía y lógica formal</p>
+          <h1 id="hero-title">Aprende a <span>razonar</span> con claridad.</h1>
+          <p class="hero-description">
+            Convierte ideas cotidianas en símbolos, comprueba su verdad y descubre cuándo un argumento realmente sostiene su conclusión.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#conceptos">Empezar la ruta <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#tablas">Ir a la tabla de verdad</a>
+          </div>
+        </div>
+        <aside class="argument-visual" aria-label="Esquema de un argumento">
+          <p class="visual-label">Un argumento bien armado</p>
+          <div class="argument-line">
+            <span class="argument-tag">P1</span>
+            <p>Si estudio, apruebo.</p>
+            <span class="formula">p → q</span>
+          </div>
+          <div class="argument-line">
+            <span class="argument-tag">P2</span>
+            <p>Estudio.</p>
+            <span class="formula">p</span>
+          </div>
+          <div class="argument-divider" aria-hidden="true"></div>
+          <div class="argument-line conclusion-line">
+            <span class="argument-tag">∴</span>
+            <p>Apruebo.</p>
+            <span class="formula">q</span>
+          </div>
+          <p class="visual-note">La forma es válida: aplica <strong>Modus Ponens</strong>.</p>
+        </aside>
+      </section>
+
+      <section class="learning-progress" aria-label="Progreso de las actividades">
+        <div>
+          <p class="progress-label">Tu recorrido</p>
+          <p><strong id="progress-count">0</strong> de <span id="progress-total">6</span> retos resueltos</p>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <span data-progress-activity="connectors"></span>
+          <span data-progress-activity="symbolization"></span>
+          <span data-progress-activity="truth-table"></span>
+          <span data-progress-activity="classification"></span>
+          <span data-progress-activity="validity"></span>
+          <span data-progress-activity="proof"></span>
+        </div>
+      </section>
+
+      <section class="section-shell concepts-section" id="conceptos" aria-labelledby="concepts-title">
+        <div class="section-heading">
+          <p class="section-number">01 · Base conceptual</p>
+          <h2 id="concepts-title">Antes de simbolizar, entiende qué estás haciendo.</h2>
+          <p>
+            La lógica estudia la forma de las razones. No pregunta primero si una idea nos gusta: pregunta si la conclusión se sigue de las premisas.
+          </p>
+        </div>
+
+        <div class="concept-grid">
+          <article class="concept-card featured-concept">
+            <div class="concept-card-top">
+              <span class="concept-icon" aria-hidden="true">?</span>
+              <p class="card-kicker">Filosofía</p>
+            </div>
+            <h3>Filosofía</h3>
+            <p>Es una búsqueda razonada de respuestas sobre el conocimiento, la realidad y la acción humana.</p>
+            <div class="concept-representation">
+              <span>Representación</span>
+              <strong>P1, P2 ⟹ C</strong>
+            </div>
+            <p class="example"><strong>Ejemplo:</strong> una pregunta filosófica pide razones para aceptar una conclusión, no solo una opinión.</p>
+            <p class="memory-tip"><strong>Clave:</strong> filosofar exige justificar lo que afirmamos.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-top">
+              <span class="concept-icon" aria-hidden="true">∴</span>
+              <p class="card-kicker">Herramienta</p>
+            </div>
+            <h3>Lógica</h3>
+            <p>Disciplina que evalúa si un razonamiento está construido correctamente.</p>
+            <div class="concept-representation">
+              <span>Esquema</span>
+              <strong>P1, P2 ∴ C</strong>
+            </div>
+            <p class="example"><strong>Ejemplo:</strong> de “Todos los mamíferos respiran” y “Ana es mamífera” se infiere “Ana respira”.</p>
+            <p class="memory-tip"><strong>Clave:</strong> <span class="formula">∴</span> se lee “por lo tanto”.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-top">
+              <span class="concept-icon" aria-hidden="true">p</span>
+              <p class="card-kicker">Lenguaje formal</p>
+            </div>
+            <h3>Lógica proposicional</h3>
+            <p>Analiza proposiciones completas y las relaciones que forman mediante conectores.</p>
+            <div class="concept-representation">
+              <span>Alfabeto básico</span>
+              <strong>p, q, r · ¬ ∧ ∨ → ↔</strong>
+            </div>
+            <p class="example"><strong>Ejemplo:</strong> <span class="formula">p</span>: “Llueve”; <span class="formula">q</span>: “Llevo paraguas”.</p>
+            <p class="memory-tip"><strong>Clave:</strong> se estudia la forma, no el tema particular.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-top">
+              <span class="concept-icon" aria-hidden="true">V/F</span>
+              <p class="card-kicker">Unidad mínima</p>
+            </div>
+            <h3>Proposición</h3>
+            <p>Enunciado declarativo al que puede asignarse un valor de verdad: verdadero o falso.</p>
+            <div class="concept-representation">
+              <span>Símbolo</span>
+              <strong>v(p) ∈ {V, F}</strong>
+            </div>
+            <p class="example"><strong>Ejemplo:</strong> “La biblioteca está abierta” puede ser V o F. “¿Está abierta?” no es proposición.</p>
+            <p class="memory-tip"><strong>Clave:</strong> preguntas, órdenes y deseos no tienen valor de verdad.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-top">
+              <span class="concept-icon" aria-hidden="true">( )</span>
+              <p class="card-kicker">Reglas de formación</p>
+            </div>
+            <h3>Sintaxis</h3>
+            <p>Conjunto de reglas que indica qué símbolos pueden combinarse para formar una expresión correcta.</p>
+            <div class="concept-representation">
+              <span>Fórmula bien formada</span>
+              <strong>(p ∧ q)</strong>
+            </div>
+            <p class="example"><strong>Ejemplo:</strong> <span class="formula">(p ∧ q)</span> está bien formada; <span class="formula">∧ p q</span> no pertenece a esta notación infija.</p>
+            <p class="memory-tip"><strong>Clave:</strong> primero orden; luego interpretación.</p>
+          </article>
+
+          <article class="concept-card">
+            <div class="concept-card-top">
+              <span class="concept-icon" aria-hidden="true">L</span>
+              <p class="card-kicker">Sistema</p>
+            </div>
+            <h3>Cálculo de proposiciones</h3>
+            <p>Sistema formal que usa letras, conectores y reglas para representar y derivar razonamientos.</p>
+            <div class="concept-representation">
+              <span>Estructura</span>
+              <strong>L = ⟨símbolos, reglas, pruebas⟩</strong>
+            </div>
+            <p class="example"><strong>Ejemplo:</strong> desde <span class="formula">p → q</span> y <span class="formula">p</span> se deriva <span class="formula">q</span>.</p>
+            <p class="memory-tip"><strong>Clave:</strong> permite comprobar inferencias de manera pública y precisa.</p>
+          </article>
+
+          <article class="concept-card featured-concept">
+            <div class="concept-card-top">
+              <span class="concept-icon" aria-hidden="true">⇒</span>
+              <p class="card-kicker">Razonamiento</p>
+            </div>
+            <h3>Argumento</h3>
+            <p>Conjunto de premisas presentadas como razones para aceptar una conclusión.</p>
+            <div class="concept-representation">
+              <span>Forma</span>
+              <strong>P1, P2, … ∴ C</strong>
+            </div>
+            <p class="example"><strong>Ejemplo:</strong> “Si llueve, la calle se moja. Llueve. Por tanto, la calle se moja”.</p>
+            <p class="memory-tip"><strong>Clave:</strong> válido no significa “verdadero”: significa que la conclusión no puede fallar si las premisas son verdaderas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell connector-section" id="conectores" aria-labelledby="connectors-title">
+        <div class="section-heading compact-heading">
+          <p class="section-number">02 · Conectores lógicos</p>
+          <h2 id="connectors-title">Las piezas que unen proposiciones.</h2>
+          <p>Cada conector tiene una regla estable: el valor de una proposición compuesta depende de los valores de sus partes.</p>
+        </div>
+
+        <div class="connector-grid">
+          <article class="connector-card negation-card">
+            <span class="connector-symbol">¬</span>
+            <h3>Negación</h3>
+            <p class="connector-formula">¬p · “no p”</p>
+            <p>Invierte el valor de verdad de una proposición.</p>
+            <div class="truth-mini"><span>p: V</span><span>¬p: F</span></div>
+          </article>
+          <article class="connector-card">
+            <span class="connector-symbol">∧</span>
+            <h3>Conjunción</h3>
+            <p class="connector-formula">p ∧ q · “p y q”</p>
+            <p>Solo es verdadera cuando ambas partes son verdaderas.</p>
+            <div class="truth-mini"><span>V ∧ V</span><span>= V</span></div>
+          </article>
+          <article class="connector-card">
+            <span class="connector-symbol">∨</span>
+            <h3>Disyunción</h3>
+            <p class="connector-formula">p ∨ q · “p o q”</p>
+            <p>Es inclusiva: basta con que una de las dos sea verdadera.</p>
+            <div class="truth-mini"><span>F ∨ F</span><span>= F</span></div>
+          </article>
+          <article class="connector-card">
+            <span class="connector-symbol">→</span>
+            <h3>Condicional</h3>
+            <p class="connector-formula">p → q · “si p, entonces q”</p>
+            <p>Solo falla cuando p es verdadera y q es falsa.</p>
+            <div class="truth-mini"><span>V → F</span><span>= F</span></div>
+          </article>
+          <article class="connector-card">
+            <span class="connector-symbol">↔</span>
+            <h3>Bicondicional</h3>
+            <p class="connector-formula">p ↔ q · “p si y solo si q”</p>
+            <p>Es verdadero cuando p y q tienen el mismo valor.</p>
+            <div class="truth-mini"><span>V ↔ V</span><span>= V</span></div>
+          </article>
+          <article class="connector-card exclusive-card">
+            <span class="connector-symbol">⊻</span>
+            <h3>O exclusiva</h3>
+            <p class="connector-formula">p ⊻ q · “p o q, pero no ambos”</p>
+            <p>Es verdadera cuando exactamente una parte es verdadera.</p>
+            <div class="truth-mini"><span>V ⊻ V</span><span>= F</span></div>
+          </article>
+        </div>
+
+        <article class="practice-panel" aria-labelledby="connector-practice-title">
+          <div class="practice-heading">
+            <p class="card-kicker">Reto 1 · Traducción</p>
+            <h3 id="connector-practice-title">Elige el conector que expresa cada enunciado.</h3>
+            <p>Asume que las letras representan las proposiciones simples indicadas.</p>
+          </div>
+          <div class="connector-questions">
+            <label class="challenge-row">
+              <span><strong>1.</strong> “No hay clase” si <span class="formula">p</span> = “Hay clase”.</span>
+              <select data-connector-answer="¬p" aria-label="Conector para No hay clase">
+                <option value="">Elige una opción</option>
+                <option value="¬p">¬p</option>
+                <option value="p ∧ q">p ∧ q</option>
+                <option value="p → q">p → q</option>
+              </select>
+            </label>
+            <label class="challenge-row">
+              <span><strong>2.</strong> “Leo y subrayo” si <span class="formula">p</span> = “Leo” y <span class="formula">q</span> = “Subrayo”.</span>
+              <select data-connector-answer="p ∧ q" aria-label="Conector para Leo y subrayo">
+                <option value="">Elige una opción</option>
+                <option value="p ∨ q">p ∨ q</option>
+                <option value="p ∧ q">p ∧ q</option>
+                <option value="p ↔ q">p ↔ q</option>
+              </select>
+            </label>
+            <label class="challenge-row">
+              <span><strong>3.</strong> “Si preparo el examen, apruebo”.</span>
+              <select data-connector-answer="p → q" aria-label="Conector para Si preparo el examen, apruebo">
+                <option value="">Elige una opción</option>
+                <option value="p ↔ q">p ↔ q</option>
+                <option value="p → q">p → q</option>
+                <option value="¬p">¬p</option>
+              </select>
+            </label>
+            <label class="challenge-row">
+              <span><strong>4.</strong> “Asisto si y solo si estoy inscrito”.</span>
+              <select data-connector-answer="p ↔ q" aria-label="Conector para Asisto si y solo si estoy inscrito">
+                <option value="">Elige una opción</option>
+                <option value="p → q">p → q</option>
+                <option value="p ∧ q">p ∧ q</option>
+                <option value="p ↔ q">p ↔ q</option>
+              </select>
+            </label>
+          </div>
+          <div class="practice-actions">
+            <button class="button button-primary" type="button" id="check-connectors">Revisar conectores</button>
+            <p class="feedback" id="connector-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-shell truth-section" id="tablas" aria-labelledby="truth-title">
+        <div class="section-heading compact-heading">
+          <p class="section-number">03 · Semántica</p>
+          <h2 id="truth-title">Una tabla de verdad hace visibles todos los casos.</h2>
+          <p>Completa la última columna. Recuerda: <span class="formula">V → F</span> es el único caso falso de un condicional.</p>
+        </div>
+
+        <div class="truth-workspace">
+          <div class="truth-explainer">
+            <p class="card-kicker">Tabla interactiva</p>
+            <h3>Escoge una fórmula para analizar.</h3>
+            <label for="truth-formula-select">Fórmula</label>
+            <select id="truth-formula-select">
+              <option value="negation">¬p</option>
+              <option value="conjunction">p ∧ q</option>
+              <option value="disjunction">p ∨ q</option>
+              <option value="conditional">p → q</option>
+              <option value="biconditional">p ↔ q</option>
+              <option value="tautology">(p ∧ q) → p</option>
+            </select>
+            <div class="instruction-note">
+              <span aria-hidden="true">✦</span>
+              <p><strong>Método:</strong> lee una fila, aplica la regla del conector y selecciona V o F antes de revisar.</p>
+            </div>
+          </div>
+          <div class="truth-table-card">
+            <div class="table-title-row">
+              <div>
+                <p class="card-kicker">Tu cálculo</p>
+                <h3 id="truth-table-title">Completa la columna final</h3>
+              </div>
+              <span class="formula large-formula" id="active-formula">¬p</span>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr id="truth-table-header"></tr>
+                </thead>
+                <tbody id="truth-table-body"></tbody>
+              </table>
+            </div>
+            <div class="practice-actions table-actions">
+              <button class="button button-primary" type="button" id="check-truth-table">Comprobar la tabla</button>
+              <p class="feedback" id="truth-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell practice-section" id="practica" aria-labelledby="practice-title">
+        <div class="section-heading compact-heading">
+          <p class="section-number">04 · Práctica guiada</p>
+          <h2 id="practice-title">Ensaya, equivócate y justifica.</h2>
+          <p>La respuesta importa, pero también la regla que te permite defenderla.</p>
+        </div>
+
+        <div class="practice-grid">
+          <article class="practice-panel symbolization-panel">
+            <div class="practice-heading">
+              <p class="card-kicker">Reto 2 · Simbolización</p>
+              <h3>Pasa del lenguaje cotidiano a la fórmula.</h3>
+            </div>
+            <div class="definition-box">
+              <p><span class="formula">p</span> = “Llueve”</p>
+              <p><span class="formula">q</span> = “Hace frío”</p>
+              <strong>Enunciado: “No llueve y hace frío”.</strong>
+            </div>
+            <label for="symbolization-answer">¿Cuál es su representación?</label>
+            <select id="symbolization-answer">
+              <option value="">Elige una fórmula</option>
+              <option value="p ∧ ¬q">p ∧ ¬q</option>
+              <option value="¬p ∧ q">¬p ∧ q</option>
+              <option value="¬(p ∧ q)">¬(p ∧ q)</option>
+            </select>
+            <div class="practice-actions">
+              <button class="button button-primary" type="button" id="check-symbolization">Revisar fórmula</button>
+              <p class="feedback" id="symbolization-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </article>
+
+          <article class="practice-panel classification-panel">
+            <div class="practice-heading">
+              <p class="card-kicker">Reto 3 · Clasificación</p>
+              <h3>Clasifica las fórmulas según sus valores posibles.</h3>
+              <p><strong>Tautología:</strong> siempre V · <strong>Contradicción:</strong> siempre F · <strong>Contingencia:</strong> a veces V y a veces F.</p>
+            </div>
+            <div class="classification-questions">
+              <label class="classification-row">
+                <span class="formula">p ∨ ¬p</span>
+                <select data-classification-answer="tautologia" aria-label="Clasificación de p o no p">
+                  <option value="">Clasifica</option>
+                  <option value="tautologia">Tautología</option>
+                  <option value="contradiccion">Contradicción</option>
+                  <option value="contingencia">Contingencia</option>
+                </select>
+              </label>
+              <label class="classification-row">
+                <span class="formula">p ∧ ¬p</span>
+                <select data-classification-answer="contradiccion" aria-label="Clasificación de p y no p">
+                  <option value="">Clasifica</option>
+                  <option value="tautologia">Tautología</option>
+                  <option value="contradiccion">Contradicción</option>
+                  <option value="contingencia">Contingencia</option>
+                </select>
+              </label>
+              <label class="classification-row">
+                <span class="formula">p → q</span>
+                <select data-classification-answer="contingencia" aria-label="Clasificación de si p entonces q">
+                  <option value="">Clasifica</option>
+                  <option value="tautologia">Tautología</option>
+                  <option value="contradiccion">Contradicción</option>
+                  <option value="contingencia">Contingencia</option>
+                </select>
+              </label>
+            </div>
+            <div class="practice-actions">
+              <button class="button button-primary" type="button" id="check-classification">Revisar clasificación</button>
+              <p class="feedback" id="classification-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </article>
+
+          <article class="practice-panel validity-panel">
+            <div class="practice-heading">
+              <p class="card-kicker">Reto 4 · Validez</p>
+              <h3>¿La conclusión se sigue necesariamente?</h3>
+            </div>
+            <div class="argument-box">
+              <p><span>P1</span><span class="formula">p → q</span> Si estudio, apruebo.</p>
+              <p><span>P2</span><span class="formula">p</span> Estudio.</p>
+              <div></div>
+              <p><span>∴</span><span class="formula">q</span> Apruebo.</p>
+            </div>
+            <div class="two-inputs">
+              <label for="validity-answer">Este argumento es…
+                <select id="validity-answer">
+                  <option value="">Elige una opción</option>
+                  <option value="valid">Válido</option>
+                  <option value="invalid">Inválido</option>
+                </select>
+              </label>
+              <label for="validity-rule">La regla aplicada es…
+                <select id="validity-rule">
+                  <option value="">Elige una regla</option>
+                  <option value="modus-ponens">Modus Ponens</option>
+                  <option value="modus-tollens">Modus Tollens</option>
+                  <option value="addition">Adición</option>
+                </select>
+              </label>
+            </div>
+            <div class="practice-actions">
+              <button class="button button-primary" type="button" id="check-validity">Comprobar argumento</button>
+              <p class="feedback" id="validity-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </article>
+
+          <article class="practice-panel proof-panel">
+            <div class="practice-heading">
+              <p class="card-kicker">Reto 5 · Deducción natural</p>
+              <h3>Completa una derivación corta.</h3>
+            </div>
+            <div class="proof-premises" aria-label="Premisas de la demostración">
+              <p><span>1</span><span class="formula">p ∧ q</span> Premisa</p>
+              <p><span>2</span><span class="formula">p → r</span> Premisa</p>
+            </div>
+            <div class="proof-row">
+              <span class="line-number">3</span>
+              <select id="proof-first-formula" aria-label="Fórmula de la línea 3">
+                <option value="">Fórmula</option>
+                <option value="p">p</option>
+                <option value="q">q</option>
+                <option value="r">r</option>
+              </select>
+              <select id="proof-first-rule" aria-label="Regla de la línea 3">
+                <option value="">Regla</option>
+                <option value="simplification">Simplificación 1</option>
+                <option value="modus-ponens">Modus Ponens 1,2</option>
+                <option value="addition">Adición 1</option>
+              </select>
+            </div>
+            <div class="proof-row">
+              <span class="line-number">4</span>
+              <select id="proof-second-formula" aria-label="Fórmula de la línea 4">
+                <option value="">Fórmula</option>
+                <option value="p">p</option>
+                <option value="q">q</option>
+                <option value="r">r</option>
+              </select>
+              <select id="proof-second-rule" aria-label="Regla de la línea 4">
+                <option value="">Regla</option>
+                <option value="simplification">Simplificación 1</option>
+                <option value="modus-ponens">Modus Ponens 2,3</option>
+                <option value="addition">Adición 3</option>
+              </select>
+            </div>
+            <div class="practice-actions">
+              <button class="button button-primary" type="button" id="check-proof">Revisar derivación</button>
+              <p class="feedback" id="proof-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-section" aria-labelledby="closing-title">
+        <div>
+          <p class="section-number">Siguiente paso</p>
+          <h2 id="closing-title">Razonar bien es hacer explícitas las reglas.</h2>
+        </div>
+        <p>Cuando domines las proposiciones, podrás avanzar a cuantificadores, predicados y demostraciones más extensas.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Hecho para aprender lógica paso a paso.</p>
+      <a href="#inicio">Volver al inicio ↑</a>
+    </footer>
+  </body>
+</html>
