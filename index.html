@@ -198,6 +198,13 @@
             <p class="memory-tip"><strong>Clave:</strong> válido no significa “verdadero”: significa que la conclusión no puede fallar si las premisas son verdaderas.</p>
           </article>
         </div>
+
+        <aside class="source-note source-note-wittgenstein" aria-label="Nota de lectura sobre lenguaje y lógica">
+          <p class="source-label">Pausa de lectura · Lenguaje y forma</p>
+          <blockquote>«Los límites de mi lenguaje significan los límites de mi mundo».</blockquote>
+          <p>Para Wittgenstein, aclarar la forma de lo que decimos ayuda a distinguir entre una proposición, una pregunta y una combinación de signos sin sentido lógico. Al simbolizar, no abandonas el lenguaje cotidiano: haces explícita su estructura.</p>
+          <p class="source-reference"><a href="https://books.wittgensteinproject.org/pdf/spanish/Tratado%20l%C3%B3gico-filos%C3%B3fico.pdf" target="_blank" rel="noopener noreferrer">Wittgenstein, <em>Tractatus logico-philosophicus</em>, 4.003, p. 32; 5.6, p. 92.</a></p>
+        </aside>
       </section>
 
       <section class="section-shell connector-section" id="conectores" aria-labelledby="connectors-title">
@@ -424,6 +431,91 @@
             </div>
           </article>
 
+        </div>
+      </section>
+
+      <section class="section-shell rules-section" id="reglas" aria-labelledby="rules-title">
+        <div class="section-heading compact-heading">
+          <p class="section-number">05 · Reglas de inferencia</p>
+          <h2 id="rules-title">Una regla es un puente válido entre premisas y conclusión.</h2>
+          <p>
+            Las reglas de inferencia no dependen del tema de las proposiciones: describen formas de razonamiento que conservan la verdad. Si las premisas son verdaderas, la conclusión no puede ser falsa.
+          </p>
+        </div>
+
+        <div class="rule-introduction">
+          <div>
+            <p class="card-kicker">Cómo aplicarlas</p>
+            <h3>Reconoce primero la forma, después el contenido.</h3>
+            <p>Subraya los conectores, compara las premisas con el patrón y solo entonces deriva una nueva línea. La regla justifica el paso; no es un nombre decorativo.</p>
+          </div>
+          <ol class="reasoning-steps">
+            <li><span>1</span> Identifica las premisas.</li>
+            <li><span>2</span> Localiza el conector principal.</li>
+            <li><span>3</span> Compara con una forma válida.</li>
+            <li><span>4</span> Escribe la conclusión y su regla.</li>
+          </ol>
+        </div>
+
+        <div class="rule-grid">
+          <article class="rule-card featured-rule">
+            <p class="rule-code">MP · Modus Ponens</p>
+            <span class="rule-pattern">p → q<br />p<br /><b>∴ q</b></span>
+            <h3>Afirma el antecedente</h3>
+            <p>Si se cumple p y sabemos que p conduce a q, podemos afirmar q.</p>
+            <p class="rule-example"><strong>Ejemplo:</strong> Si repaso, entiendo. Repaso. Por tanto, entiendo.</p>
+          </article>
+          <article class="rule-card">
+            <p class="rule-code">MT · Modus Tollens</p>
+            <span class="rule-pattern">p → q<br />¬q<br /><b>∴ ¬p</b></span>
+            <h3>Niega el consecuente</h3>
+            <p>Si q no ocurre, p tampoco pudo haber ocurrido cuando p implicaba q.</p>
+            <p class="rule-example"><strong>Ejemplo:</strong> Si hay clase, el salón está abierto. No está abierto. Entonces no hay clase.</p>
+          </article>
+          <article class="rule-card">
+            <p class="rule-code">∧I · Conjunción</p>
+            <span class="rule-pattern">p<br />q<br /><b>∴ p ∧ q</b></span>
+            <h3>Une dos afirmaciones</h3>
+            <p>Con dos proposiciones establecidas puedes formar una conjunción.</p>
+            <p class="rule-example"><strong>Ejemplo:</strong> Leo. Tomo notas. Por tanto, leo y tomo notas.</p>
+          </article>
+          <article class="rule-card">
+            <p class="rule-code">∧E · Simplificación</p>
+            <span class="rule-pattern">p ∧ q<br /><b>∴ p</b><br />o <b>∴ q</b></span>
+            <h3>Extrae una parte</h3>
+            <p>Una conjunción garantiza cada uno de sus dos componentes.</p>
+            <p class="rule-example"><strong>Ejemplo:</strong> Estudio y practico. Por tanto, estudio.</p>
+          </article>
+          <article class="rule-card">
+            <p class="rule-code">∨I · Adición</p>
+            <span class="rule-pattern">p<br /><b>∴ p ∨ q</b></span>
+            <h3>Amplía con una alternativa</h3>
+            <p>Si p es verdadera, “p o q” también lo es, aunque no sepamos nada de q.</p>
+            <p class="rule-example"><strong>Ejemplo:</strong> Es lunes. Por tanto, es lunes o está lloviendo.</p>
+          </article>
+          <article class="rule-card">
+            <p class="rule-code">SD · Silogismo disyuntivo</p>
+            <span class="rule-pattern">p ∨ q<br />¬p<br /><b>∴ q</b></span>
+            <h3>Descarta una opción</h3>
+            <p>Si una de dos alternativas debe darse y descartas una, queda la otra.</p>
+            <p class="rule-example"><strong>Ejemplo:</strong> O el libro está en casa o en la mochila. No está en casa. Está en la mochila.</p>
+          </article>
+          <article class="rule-card">
+            <p class="rule-code">SH · Silogismo hipotético</p>
+            <span class="rule-pattern">p → q<br />q → r<br /><b>∴ p → r</b></span>
+            <h3>Encadena condiciones</h3>
+            <p>Cuando una condición lleva a otra y esta a una tercera, puedes conectar los extremos.</p>
+            <p class="rule-example"><strong>Ejemplo:</strong> Si investigo, comprendo; si comprendo, explico. Si investigo, explico.</p>
+          </article>
+        </div>
+
+        <aside class="source-note source-note-copi" aria-label="Nota de lectura sobre reglas de inferencia">
+          <p class="source-label">Pausa de lectura · Caja de herramientas</p>
+          <p>Las reglas de inferencia funcionan como una caja de herramientas: no se eligen por intuición, sino porque su forma conserva la verdad. Por eso, una demostración debe indicar qué regla justifica cada línea.</p>
+          <p class="source-reference"><a href="https://books.google.com/books/about/Introduction_to_Logic.html?id=1iUDDQAAQBAJ" target="_blank" rel="noopener noreferrer">Copi, Cohen y McMahon, <em>Introduction to Logic</em>, 14.ª ed., §9.2, pp. 410–413 del PDF digital consultado.</a></p>
+        </aside>
+
+        <div class="rule-application-grid">
           <article class="practice-panel validity-panel">
             <div class="practice-heading">
               <p class="card-kicker">Reto 4 · Validez</p>
@@ -503,82 +595,6 @@
             </div>
           </article>
         </div>
-      </section>
-
-      <section class="section-shell rules-section" id="reglas" aria-labelledby="rules-title">
-        <div class="section-heading compact-heading">
-          <p class="section-number">05 · Reglas de inferencia</p>
-          <h2 id="rules-title">Una regla es un puente válido entre premisas y conclusión.</h2>
-          <p>
-            Las reglas de inferencia no dependen del tema de las proposiciones: describen formas de razonamiento que conservan la verdad. Si las premisas son verdaderas, la conclusión no puede ser falsa.
-          </p>
-        </div>
-
-        <div class="rule-introduction">
-          <div>
-            <p class="card-kicker">Cómo aplicarlas</p>
-            <h3>Reconoce primero la forma, después el contenido.</h3>
-            <p>Subraya los conectores, compara las premisas con el patrón y solo entonces deriva una nueva línea. La regla justifica el paso; no es un nombre decorativo.</p>
-          </div>
-          <ol class="reasoning-steps">
-            <li><span>1</span> Identifica las premisas.</li>
-            <li><span>2</span> Localiza el conector principal.</li>
-            <li><span>3</span> Compara con una forma válida.</li>
-            <li><span>4</span> Escribe la conclusión y su regla.</li>
-          </ol>
-        </div>
-
-        <div class="rule-grid">
-          <article class="rule-card featured-rule">
-            <p class="rule-code">MP · Modus Ponens</p>
-            <span class="rule-pattern">p → q<br />p<br /><b>∴ q</b></span>
-            <h3>Afirma el antecedente</h3>
-            <p>Si se cumple p y sabemos que p conduce a q, podemos afirmar q.</p>
-            <p class="rule-example"><strong>Ejemplo:</strong> Si repaso, entiendo. Repaso. Por tanto, entiendo.</p>
-          </article>
-          <article class="rule-card">
-            <p class="rule-code">MT · Modus Tollens</p>
-            <span class="rule-pattern">p → q<br />¬q<br /><b>∴ ¬p</b></span>
-            <h3>Niega el consecuente</h3>
-            <p>Si q no ocurre, p tampoco pudo haber ocurrido cuando p implicaba q.</p>
-            <p class="rule-example"><strong>Ejemplo:</strong> Si hay clase, el salón está abierto. No está abierto. Entonces no hay clase.</p>
-          </article>
-          <article class="rule-card">
-            <p class="rule-code">∧I · Conjunción</p>
-            <span class="rule-pattern">p<br />q<br /><b>∴ p ∧ q</b></span>
-            <h3>Une dos afirmaciones</h3>
-            <p>Con dos proposiciones establecidas puedes formar una conjunción.</p>
-            <p class="rule-example"><strong>Ejemplo:</strong> Leo. Tomo notas. Por tanto, leo y tomo notas.</p>
-          </article>
-          <article class="rule-card">
-            <p class="rule-code">∧E · Simplificación</p>
-            <span class="rule-pattern">p ∧ q<br /><b>∴ p</b><br />o <b>∴ q</b></span>
-            <h3>Extrae una parte</h3>
-            <p>Una conjunción garantiza cada uno de sus dos componentes.</p>
-            <p class="rule-example"><strong>Ejemplo:</strong> Estudio y practico. Por tanto, estudio.</p>
-          </article>
-          <article class="rule-card">
-            <p class="rule-code">∨I · Adición</p>
-            <span class="rule-pattern">p<br /><b>∴ p ∨ q</b></span>
-            <h3>Amplía con una alternativa</h3>
-            <p>Si p es verdadera, “p o q” también lo es, aunque no sepamos nada de q.</p>
-            <p class="rule-example"><strong>Ejemplo:</strong> Es lunes. Por tanto, es lunes o está lloviendo.</p>
-          </article>
-          <article class="rule-card">
-            <p class="rule-code">SD · Silogismo disyuntivo</p>
-            <span class="rule-pattern">p ∨ q<br />¬p<br /><b>∴ q</b></span>
-            <h3>Descarta una opción</h3>
-            <p>Si una de dos alternativas debe darse y descartas una, queda la otra.</p>
-            <p class="rule-example"><strong>Ejemplo:</strong> O el libro está en casa o en la mochila. No está en casa. Está en la mochila.</p>
-          </article>
-          <article class="rule-card">
-            <p class="rule-code">SH · Silogismo hipotético</p>
-            <span class="rule-pattern">p → q<br />q → r<br /><b>∴ p → r</b></span>
-            <h3>Encadena condiciones</h3>
-            <p>Cuando una condición lleva a otra y esta a una tercera, puedes conectar los extremos.</p>
-            <p class="rule-example"><strong>Ejemplo:</strong> Si investigo, comprendo; si comprendo, explico. Si investigo, explico.</p>
-          </article>
-        </div>
 
         <article class="practice-panel rule-practice-panel" aria-labelledby="rule-practice-title">
           <div class="practice-heading">
@@ -648,6 +664,12 @@
             <div><strong>Lenguaje</strong><p>Cambia o confunde el sentido de una palabra.</p></div>
           </div>
         </div>
+
+        <aside class="source-note source-note-copi" aria-label="Nota de lectura sobre falacias">
+          <p class="source-label">Pausa de lectura · Error recurrente</p>
+          <p>Una falacia no es solo una conclusión falsa: es una forma de razonar que parece convincente, pero no da el respaldo que promete. Clasificar el error permite preguntar qué evidencia o conexión lógica hace falta.</p>
+          <p class="source-reference"><a href="https://books.google.com/books/about/Introduction_to_Logic.html?id=1iUDDQAAQBAJ" target="_blank" rel="noopener noreferrer">Copi, Cohen y McMahon, <em>Introduction to Logic</em>, 14.ª ed., §4.1, pp. 145–146 del PDF digital consultado.</a></p>
+        </aside>
 
         <div class="fallacy-grid">
           <article class="fallacy-card">
@@ -780,6 +802,12 @@
           </ol>
         </div>
 
+        <aside class="source-note source-note-copi" aria-label="Nota de lectura sobre silogismos categóricos">
+          <p class="source-label">Pausa de lectura · Forma categórica</p>
+          <p>El modo registra los tipos A, E, I u O de las tres proposiciones; la figura registra la posición del término medio. Separar ambos elementos evita decidir la validez por el contenido de las palabras.</p>
+          <p class="source-reference"><a href="https://books.google.com/books/about/Introduction_to_Logic.html?id=1iUDDQAAQBAJ" target="_blank" rel="noopener noreferrer">Copi, Cohen y McMahon, <em>Introduction to Logic</em>, 14.ª ed., §6.5, pp. 286–287 del PDF digital consultado.</a></p>
+        </aside>
+
         <article class="practice-panel syllogism-practice-panel" aria-labelledby="syllogism-practice-title">
           <div class="practice-heading">
             <p class="card-kicker">Reto 8 · Forma y validez</p>
@@ -894,6 +922,12 @@
           </article>
         </div>
 
+        <aside class="source-note source-note-copi" aria-label="Nota de lectura sobre cuantificadores">
+          <p class="source-label">Pausa de lectura · Alcance y existencia</p>
+          <p>Los cuantificadores amplían la lógica proposicional al permitir razonar sobre individuos de un dominio. Antes de aplicar una regla, verifica si la afirmación habla de todos los casos o de al menos uno.</p>
+          <p class="source-reference"><a href="https://books.google.com/books/about/Introduction_to_Logic.html?id=1iUDDQAAQBAJ" target="_blank" rel="noopener noreferrer">Copi, Cohen y McMahon, <em>Introduction to Logic</em>, 14.ª ed., §10.3, p. 480; §10.5, pp. 497–502 del PDF digital consultado.</a></p>
+        </aside>
+
         <article class="practice-panel quantifier-practice-panel" aria-labelledby="quantifier-practice-title">
           <div class="practice-heading">
             <p class="card-kicker">Reto 9 · Cuantifica con cuidado</p>
@@ -933,6 +967,38 @@
             <p class="feedback" id="quantifier-feedback" role="status" aria-live="polite"></p>
           </div>
         </article>
+      </section>
+
+      <section class="section-shell sources-section" id="fuentes" aria-labelledby="sources-title">
+        <div class="section-heading compact-heading">
+          <p class="section-number">09 · Lecturas y próximos retos</p>
+          <h2 id="sources-title">Las referencias sirven para seguir investigando, no para memorizar autoridades.</h2>
+          <p>Las notas de lectura indican el pasaje y la paginación de la versión digital consultada. Si trabajas con otra edición, conserva la sección o proposición y comprueba la página correspondiente.</p>
+        </div>
+
+        <div class="sources-grid">
+          <article class="reference-card">
+            <p class="card-kicker">Bibliografía 01</p>
+            <h3>Lenguaje, mundo y forma lógica</h3>
+            <p>Wittgenstein, L. (1922). <em>Tractatus logico-philosophicus</em>. Versión digital en español de The Wittgenstein Project: 4.003, p. 32; 5.6, p. 92.</p>
+            <a class="text-link" href="https://books.wittgensteinproject.org/pdf/spanish/Tratado%20l%C3%B3gico-filos%C3%B3fico.pdf" target="_blank" rel="noopener noreferrer">Abrir la versión digital ↗</a>
+          </article>
+          <article class="reference-card">
+            <p class="card-kicker">Bibliografía 02</p>
+            <h3>Instrumentos para analizar argumentos</h3>
+            <p>Copi, I. M., Cohen, C. y McMahon, K. D. (2016). <em>Introduction to Logic</em> (14.ª ed.). Routledge. Pasajes consultados: §§1.1, 4.1, 6.5, 9.2, 10.3 y 10.5.</p>
+            <a class="text-link" href="https://books.google.com/books/about/Introduction_to_Logic.html?id=1iUDDQAAQBAJ" target="_blank" rel="noopener noreferrer">Consultar la ficha bibliográfica ↗</a>
+          </article>
+          <article class="reference-card extension-card">
+            <p class="card-kicker">Para complementar</p>
+            <h3>Convierte el estudio en un laboratorio.</h3>
+            <ul>
+              <li>Dibuja diagramas de Venn para comprobar silogismos categóricos.</li>
+              <li>Escribe pruebas propias y justifica cada línea con una regla.</li>
+              <li>Crea un banco de argumentos cotidianos y clasifica su forma o falacia.</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
       <section class="closing-section" aria-labelledby="closing-title">

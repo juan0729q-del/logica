@@ -910,6 +910,17 @@ td select {
   min-height: 345px;
 }
 
+.rule-application-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.rule-application-grid .practice-panel {
+  min-height: 345px;
+}
+
 .definition-box,
 .argument-box,
 .proof-premises {
@@ -1409,6 +1420,121 @@ td select {
   margin-top: 23px;
 }
 
+.source-note {
+  margin-top: 22px;
+  padding: 20px 22px;
+  border: 1px solid #dfddd7;
+  border-radius: 18px;
+}
+
+.source-note-wittgenstein {
+  background: #f4f1ff;
+  border-color: #ddd5fb;
+}
+
+.source-note-copi {
+  background: #f7fbfa;
+  border-color: #d6e9e5;
+}
+
+.source-label {
+  margin-bottom: 8px;
+  color: var(--purple);
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.source-note blockquote {
+  max-width: 710px;
+  margin: 0 0 10px;
+  color: var(--ink);
+  font-family: Georgia, serif;
+  font-size: clamp(1.15rem, 2vw, 1.52rem);
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.source-note > p:not(.source-label):not(.source-reference) {
+  max-width: 920px;
+  margin-bottom: 10px;
+  color: #53606d;
+  font-size: 0.88rem;
+}
+
+.source-reference {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.source-reference a,
+.text-link {
+  color: #396f6b;
+  font-weight: 700;
+  text-decoration-color: #8ecbc3;
+  text-underline-offset: 3px;
+}
+
+.sources-section {
+  padding-bottom: 48px;
+}
+
+.sources-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.reference-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 262px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #dfddd7;
+  border-radius: var(--radius-large);
+}
+
+.reference-card h3 {
+  margin-bottom: 9px;
+  font-size: 1.12rem;
+  letter-spacing: -0.035em;
+}
+
+.reference-card > p:not(.card-kicker) {
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.reference-card .text-link {
+  margin-top: auto;
+  font-size: 0.82rem;
+}
+
+.extension-card {
+  background: var(--purple-deep);
+  border-color: var(--purple-deep);
+}
+
+.extension-card .card-kicker,
+.extension-card h3 {
+  color: #fff;
+}
+
+.extension-card ul {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding-left: 18px;
+  color: #e1ddf6;
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
 .rule-questions,
 .fallacy-questions,
 .quantifier-questions {
@@ -1898,7 +2024,8 @@ td select {
   }
 
   .rule-grid,
-  .fallacy-grid {
+  .fallacy-grid,
+  .sources-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
@@ -1918,7 +2045,8 @@ td select {
   }
 
   .rule-grid,
-  .fallacy-grid {
+  .fallacy-grid,
+  .sources-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1949,7 +2077,9 @@ td select {
   .rule-grid,
   .fallacy-grid,
   .predicate-language-grid,
-  .quantifier-grid {
+  .quantifier-grid,
+  .rule-application-grid,
+  .sources-grid {
     grid-template-columns: 1fr;
   }
 
