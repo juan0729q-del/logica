@@ -1239,3 +1239,764 @@ td select {
     gap: 8px;
   }
 }
+
+.rules-section {
+  padding-bottom: 18px;
+}
+
+.rule-introduction {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(290px, 0.75fr);
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: clamp(24px, 4vw, 43px);
+  color: #f8f7ff;
+  background: linear-gradient(123deg, #3d2b94, #5640bb 58%, #2c7670);
+  border-radius: var(--radius-large);
+}
+
+.rule-introduction .card-kicker {
+  color: #d4cdff;
+}
+
+.rule-introduction h3 {
+  max-width: 620px;
+  margin-block: 7px 10px;
+  font-size: clamp(1.45rem, 3vw, 2.15rem);
+  letter-spacing: -0.045em;
+}
+
+.rule-introduction p:last-child {
+  max-width: 670px;
+  margin-bottom: 0;
+  color: #e2def7;
+  font-size: 0.93rem;
+}
+
+.reasoning-steps {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reasoning-steps li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  color: #effffb;
+  background: rgb(255 255 255 / 12%);
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 10px;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.reasoning-steps span {
+  display: grid;
+  width: 23px;
+  height: 23px;
+  flex: 0 0 23px;
+  place-items: center;
+  color: var(--purple-deep);
+  background: #eeeaff;
+  border-radius: 50%;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.rule-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.rule-card {
+  display: flex;
+  min-height: 282px;
+  flex-direction: column;
+  padding: 19px;
+  background: #fff;
+  border: 1px solid #dfddd7;
+  border-radius: 16px;
+}
+
+.rule-card:nth-child(3n) {
+  background: #eff9f6;
+  border-color: #d7ebe6;
+}
+
+.rule-card:nth-child(3n + 2) {
+  background: #f5f2ff;
+  border-color: #e0d9ff;
+}
+
+.featured-rule {
+  color: #f6f4ff;
+  background: var(--purple-deep) !important;
+  border-color: var(--purple-deep) !important;
+}
+
+.rule-code {
+  margin-bottom: 12px;
+  color: #6b5dae;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.featured-rule .rule-code {
+  color: #d5ccff;
+}
+
+.rule-pattern {
+  display: inline-block;
+  min-height: 74px;
+  margin-bottom: 13px;
+  color: var(--purple-deep);
+  font-family: "Cambria Math", Cambria, Georgia, serif;
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.34;
+}
+
+.rule-pattern b {
+  color: #2f746d;
+}
+
+.featured-rule .rule-pattern,
+.featured-rule .rule-pattern b {
+  color: #fff;
+}
+
+.rule-card h3 {
+  margin-bottom: 7px;
+  font-size: 1rem;
+  letter-spacing: -0.03em;
+}
+
+.rule-card > p:not(.rule-code):not(.rule-example) {
+  margin-bottom: 9px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.featured-rule > p:not(.rule-code):not(.rule-example) {
+  color: #dfdaf7;
+}
+
+.rule-example {
+  margin: auto 0 0;
+  padding-top: 10px;
+  color: #4d5867;
+  border-top: 1px solid rgb(79 76 85 / 16%);
+  font-size: 0.75rem;
+}
+
+.featured-rule .rule-example {
+  color: #e6e1fa;
+  border-top-color: rgb(255 255 255 / 22%);
+}
+
+.rule-practice-panel,
+.fallacy-practice-panel,
+.syllogism-practice-panel,
+.quantifier-practice-panel {
+  margin-top: 23px;
+}
+
+.rule-questions,
+.fallacy-questions,
+.quantifier-questions {
+  display: grid;
+  gap: 9px;
+}
+
+.rule-question-row,
+.fallacy-question-row,
+.quantifier-question-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 15px;
+  color: #3c4754;
+  background: #f7f6f3;
+  border: 1px solid #e6e4df;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+
+.rule-question-row > span,
+.fallacy-question-row > span,
+.quantifier-question-row > span {
+  max-width: 760px;
+}
+
+.rule-question-row select,
+.fallacy-question-row select,
+.quantifier-question-row select {
+  flex: 0 0 215px;
+}
+
+.fallacies-section {
+  padding-bottom: 18px;
+}
+
+.fallacy-compass {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 11px;
+  margin-bottom: 17px;
+}
+
+.fallacy-compass-item {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  padding: 15px;
+  background: #fff3ec;
+  border: 1px solid #ffddcd;
+  border-radius: 14px;
+}
+
+.fallacy-compass-item:nth-child(2n) {
+  background: #eef9f7;
+  border-color: #d2ece8;
+}
+
+.fallacy-compass-item span {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  flex: 0 0 31px;
+  place-items: center;
+  color: #9a4c2a;
+  background: #fff;
+  border-radius: 9px;
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.fallacy-compass-item:nth-child(2n) span {
+  color: var(--teal);
+}
+
+.fallacy-compass-item strong,
+.fallacy-compass-item p {
+  display: block;
+  margin: 0;
+}
+
+.fallacy-compass-item strong {
+  color: #4b3c61;
+  font-size: 0.81rem;
+}
+
+.fallacy-compass-item p {
+  color: var(--muted);
+  font-size: 0.73rem;
+}
+
+.fallacy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.fallacy-card {
+  min-height: 208px;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #dfddd7;
+  border-radius: 16px;
+}
+
+.fallacy-card:nth-child(2n) {
+  background: #fffdf9;
+}
+
+.fallacy-card h3 {
+  margin-bottom: 3px;
+  color: #37314c;
+  font-size: 1.03rem;
+  letter-spacing: -0.035em;
+}
+
+.fallacy-category {
+  margin-bottom: 10px;
+  color: #b05d38;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.fallacy-card > p:not(.fallacy-category):not(.fallacy-example) {
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.fallacy-example {
+  margin: 0;
+  padding: 10px;
+  color: #714c3a;
+  background: #fff3ec;
+  border-radius: 8px;
+  font-size: 0.74rem;
+  font-style: italic;
+}
+
+.fallacy-question-row {
+  background: #fffdf9;
+}
+
+.syllogism-section {
+  padding-bottom: 18px;
+}
+
+.syllogism-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.93fr) minmax(0, 1.07fr);
+  gap: 17px;
+}
+
+.syllogism-anatomy,
+.syllogism-guide,
+.syllogism-rules {
+  padding: clamp(23px, 3vw, 33px);
+  border-radius: var(--radius-large);
+}
+
+.syllogism-anatomy {
+  color: #f7f5ff;
+  background: #2d3672;
+}
+
+.syllogism-anatomy .card-kicker {
+  color: #bfb5fd;
+}
+
+.term-line {
+  display: grid;
+  grid-template-columns: 126px 1fr;
+  gap: 13px;
+  align-items: center;
+  padding-block: 12px;
+}
+
+.term-line > span {
+  color: #c8c3e7;
+  font-size: 0.72rem;
+  font-weight: 750;
+}
+
+.term-line strong {
+  color: #fff;
+  font-family: "Cambria Math", Cambria, Georgia, serif;
+  font-size: 1rem;
+}
+
+.term-line em {
+  padding: 2px 5px;
+  color: #fbc7a5;
+  background: rgb(255 255 255 / 10%);
+  border-radius: 5px;
+  font-style: normal;
+}
+
+.term-divider {
+  height: 1px;
+  margin-block: 1px;
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / 37%) 0 8px, transparent 8px 13px);
+}
+
+.conclusion-term strong {
+  color: #d9fff5;
+}
+
+.syllogism-note {
+  margin: 19px 0 0;
+  padding: 11px;
+  color: #e5e1fc;
+  background: rgb(255 255 255 / 10%);
+  border-radius: 9px;
+  font-size: 0.8rem;
+}
+
+.syllogism-guide {
+  background: #f8f5eb;
+  border: 1px solid #e6dfc8;
+}
+
+.categorical-forms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 13px;
+}
+
+.categorical-forms > div {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 13px;
+  background: #fff;
+  border: 1px solid #e5dfd0;
+  border-radius: 11px;
+}
+
+.categorical-forms span {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  place-items: center;
+  color: #fff;
+  background: #ad623a;
+  border-radius: 7px;
+  font-family: Georgia, serif;
+  font-weight: 700;
+}
+
+.categorical-forms p {
+  margin: 0;
+  color: #6a6258;
+  font-size: 0.75rem;
+}
+
+.categorical-forms strong {
+  color: #453a31;
+  font-family: "Cambria Math", Cambria, Georgia, serif;
+  font-size: 0.88rem;
+}
+
+.syllogism-rules {
+  margin-top: 17px;
+  color: #2e5f5d;
+  background: #eaf8f5;
+  border: 1px solid #d2ebe5;
+}
+
+.syllogism-rules .card-kicker {
+  color: var(--teal);
+}
+
+.syllogism-rules ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 28px;
+  margin: 13px 0 0;
+  padding-left: 21px;
+  font-size: 0.84rem;
+  font-weight: 650;
+}
+
+.syllogism-rules li::marker {
+  color: var(--teal);
+  font-weight: 800;
+}
+
+.syllogism-exercise .definition-box {
+  color: #605c79;
+  font-family: "Cambria Math", Cambria, Georgia, serif;
+  font-size: 0.98rem;
+  line-height: 1.62;
+}
+
+.three-inputs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.three-inputs label {
+  color: #4e5a69;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.three-inputs select {
+  width: 100%;
+  min-width: 0;
+  margin-top: 5px;
+}
+
+.quantifier-section {
+  padding-bottom: 105px;
+}
+
+.predicate-language-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.predicate-card {
+  padding: 21px;
+  background: #fff;
+  border: 1px solid #dfddd7;
+  border-radius: 17px;
+}
+
+.predicate-card:nth-child(2) {
+  background: #f4f1ff;
+  border-color: #e0d9ff;
+}
+
+.predicate-card:nth-child(3) {
+  background: #eef9f7;
+  border-color: #d3ece6;
+}
+
+.predicate-symbol {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--purple-deep);
+  font-family: "Cambria Math", Cambria, Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.predicate-card h3 {
+  margin-bottom: 7px;
+  font-size: 1.06rem;
+}
+
+.predicate-card p {
+  margin-bottom: 9px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.predicate-card p:last-child {
+  margin-bottom: 0;
+  color: #4c5765;
+}
+
+.quantifier-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.quantifier-card {
+  display: grid;
+  grid-template-columns: 81px 1fr;
+  gap: 17px;
+  padding: 25px;
+  border-radius: var(--radius-large);
+}
+
+.universal-card {
+  color: #f8f6ff;
+  background: var(--purple-deep);
+}
+
+.existential-card {
+  color: #123e3c;
+  background: #cceee8;
+}
+
+.quantifier-symbol {
+  display: grid;
+  width: 65px;
+  height: 65px;
+  place-items: center;
+  color: var(--purple-deep);
+  background: #f2efff;
+  border-radius: 18px;
+  font-family: Georgia, serif;
+  font-size: 2.7rem;
+  font-weight: 700;
+}
+
+.existential-card .quantifier-symbol {
+  color: var(--teal);
+  background: #f1fffc;
+}
+
+.quantifier-card h3 {
+  margin-bottom: 7px;
+  font-size: 1.28rem;
+  letter-spacing: -0.04em;
+}
+
+.quantifier-card p {
+  margin-bottom: 9px;
+  font-size: 0.86rem;
+}
+
+.universal-card p {
+  color: #ddd8f7;
+}
+
+.existential-card p {
+  color: #2e615d;
+}
+
+.quantifier-formula {
+  display: inline-block;
+  padding: 7px 9px;
+  color: #fff !important;
+  background: rgb(255 255 255 / 13%);
+  border-radius: 7px;
+  font-family: "Cambria Math", Cambria, Georgia, serif;
+  font-size: 1rem !important;
+  font-weight: 700;
+}
+
+.existential-card .quantifier-formula {
+  color: #175652 !important;
+  background: rgb(255 255 255 / 58%);
+}
+
+.quantifier-rules {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.quantifier-rules article {
+  min-height: 211px;
+  padding: 17px;
+  background: #fffdf8;
+  border: 1px solid #e4dfd4;
+  border-radius: 15px;
+}
+
+.quantifier-rules .rule-code {
+  margin-bottom: 10px;
+}
+
+.quantifier-rules .rule-pattern {
+  min-height: 57px;
+  margin-bottom: 9px;
+}
+
+.quantifier-rules article > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.77rem;
+}
+
+.quantifier-question-row {
+  background: #f8fbfa;
+}
+
+@media (max-width: 1100px) {
+  .main-navigation {
+    gap: 15px;
+  }
+
+  .rule-grid,
+  .fallacy-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .quantifier-rules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 980px) {
+  .rule-introduction,
+  .syllogism-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .fallacy-compass {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rule-grid,
+  .fallacy-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .quantifier-rules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .main-navigation a:nth-child(2) {
+    display: inline;
+  }
+
+  .main-navigation a:nth-child(5),
+  .main-navigation a:nth-child(6) {
+    display: none;
+  }
+
+  .rule-introduction,
+  .syllogism-anatomy,
+  .syllogism-guide,
+  .syllogism-rules,
+  .quantifier-card {
+    padding: 21px;
+    border-radius: 20px;
+  }
+
+  .rule-grid,
+  .fallacy-grid,
+  .predicate-language-grid,
+  .quantifier-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rule-card,
+  .fallacy-card {
+    min-height: 0;
+  }
+
+  .fallacy-compass,
+  .quantifier-rules,
+  .syllogism-rules ol,
+  .three-inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .rule-question-row,
+  .fallacy-question-row,
+  .quantifier-question-row {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .rule-question-row select,
+  .fallacy-question-row select,
+  .quantifier-question-row select {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .term-line {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .quantifier-card {
+    grid-template-columns: 61px 1fr;
+    gap: 13px;
+  }
+
+  .quantifier-symbol {
+    width: 52px;
+    height: 52px;
+    font-size: 2.2rem;
+  }
+
+  .quantifier-section {
+    padding-bottom: 75px;
+  }
+}

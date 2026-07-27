@@ -39,7 +39,7 @@ const formulaDefinitions = {
 };
 
 const completedActivities = new Set();
-const activityTotal = 6;
+const activityTotal = 10;
 
 const truthFormulaSelect = document.querySelector("#truth-formula-select");
 const truthTableHeader = document.querySelector("#truth-table-header");
@@ -254,6 +254,95 @@ function checkProof() {
   feedback("proof-feedback", "error", "Pista: de una conjunción puedes extraer p. Después combina p con p → r para concluir r.");
 }
 
+function checkInferenceRules() {
+  const inferenceAnswers = [...document.querySelectorAll("[data-inference-answer]")];
+  const missingAnswer = inferenceAnswers.some((selectElement) => !selectElement.value);
+
+  if (missingAnswer) {
+    feedback("inference-rules-feedback", "error", "Selecciona una regla para cada patrón antes de revisar.");
+    return;
+  }
+
+  const correctAnswers = inferenceAnswers.filter(
+    (selectElement) => selectElement.value === selectElement.dataset.inferenceAnswer,
+  ).length;
+
+  if (correctAnswers === inferenceAnswers.length) {
+    feedback("inference-rules-feedback", "success", "¡Excelente! Reconociste la forma: niega el consecuente, descarta una disyunción o une dos premisas según corresponda.");
+    markActivityComplete("rules");
+    return;
+  }
+
+  feedback("inference-rules-feedback", "error", `Tienes ${correctAnswers} de ${inferenceAnswers.length} correctas. Mira qué conector aparece en las premisas y qué cambia en la conclusión.`);
+}
+
+function checkFallacies() {
+  const fallacyAnswers = [...document.querySelectorAll("[data-fallacy-answer]")];
+  const missingAnswer = fallacyAnswers.some((selectElement) => !selectElement.value);
+
+  if (missingAnswer) {
+    feedback("fallacy-feedback", "error", "Identifica la falacia en los tres casos antes de revisar.");
+    return;
+  }
+
+  const correctAnswers = fallacyAnswers.filter(
+    (selectElement) => selectElement.value === selectElement.dataset.fallacyAnswer,
+  ).length;
+
+  if (correctAnswers === fallacyAnswers.length) {
+    feedback("fallacy-feedback", "success", "¡Correcto! Atacar a una persona, confundir una coincidencia con una causa y ocultar alternativas no justifican una conclusión.");
+    markActivityComplete("fallacies");
+    return;
+  }
+
+  feedback("fallacy-feedback", "error", `Tienes ${correctAnswers} de ${fallacyAnswers.length} correctas. Pregunta si se ataca una idea, si hay evidencia causal o si faltan alternativas.`);
+}
+
+function checkSyllogisms() {
+  const propositionAnswer = document.querySelector("#syllogism-proposition-answer").value;
+  const moodAnswer = document.querySelector("#syllogism-mood-answer").value;
+  const validityAnswer = document.querySelector("#syllogism-validity-answer").value;
+
+  if (!propositionAnswer || !moodAnswer || !validityAnswer) {
+    feedback("syllogism-feedback", "error", "Completa la forma categórica, el modo y el veredicto.");
+    return;
+  }
+
+  const syllogismIsCorrect = propositionAnswer === "e" && moodAnswer === "aaa-1" && validityAnswer === "valid";
+
+  if (syllogismIsCorrect) {
+    feedback("syllogism-feedback", "success", "¡Muy bien! “Ningún S es P” es E y el ejemplo es Barbara (AAA-1): el término medio conecta correctamente perro, mamífero y animal.");
+    markActivityComplete("syllogisms");
+    return;
+  }
+
+  feedback("syllogism-feedback", "error", "Pista: “Ningún” forma una universal negativa. Las tres premisas del ejemplo son universales afirmativas y el término medio es “mamífero”.");
+}
+
+function checkQuantifiers() {
+  const universalAnswer = document.querySelector("#quantifier-universal-answer").value;
+  const existentialAnswer = document.querySelector("#quantifier-existential-answer").value;
+  const ruleAnswer = document.querySelector("#quantifier-rule-answer").value;
+
+  if (!universalAnswer || !existentialAnswer || !ruleAnswer) {
+    feedback("quantifier-feedback", "error", "Completa las dos traducciones y selecciona la regla de derivación.");
+    return;
+  }
+
+  const quantifiersAreCorrect =
+    universalAnswer === "forall-conditional" &&
+    existentialAnswer === "exists-and-not" &&
+    ruleAnswer === "universal-instantiation";
+
+  if (quantifiersAreCorrect) {
+    feedback("quantifier-feedback", "success", "¡Exacto! ∀ expresa todos, ∃ garantiza al menos un caso y la instanciación universal permite pasar de todos a un individuo concreto.");
+    markActivityComplete("quantifiers");
+    return;
+  }
+
+  feedback("quantifier-feedback", "error", "Pista: “todo” suele requerir ∀ y una implicación; “existe alguien que… y no…” requiere ∃, ∧ y ¬.");
+}
+
 truthFormulaSelect.addEventListener("change", renderTruthTable);
 document.querySelector("#check-connectors").addEventListener("click", checkConnectorChallenge);
 document.querySelector("#check-symbolization").addEventListener("click", checkSymbolization);
@@ -261,5 +350,9 @@ document.querySelector("#check-truth-table").addEventListener("click", checkTrut
 document.querySelector("#check-classification").addEventListener("click", checkClassification);
 document.querySelector("#check-validity").addEventListener("click", checkValidity);
 document.querySelector("#check-proof").addEventListener("click", checkProof);
+document.querySelector("#check-inference-rules").addEventListener("click", checkInferenceRules);
+document.querySelector("#check-fallacies").addEventListener("click", checkFallacies);
+document.querySelector("#check-syllogisms").addEventListener("click", checkSyllogisms);
+document.querySelector("#check-quantifiers").addEventListener("click", checkQuantifiers);
 
 renderTruthTable();
